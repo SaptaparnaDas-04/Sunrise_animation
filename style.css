@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+    background: black;
+    transition: background 0.5s linear; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+}
+
+.sunrise {
+    width: 800px;
+    height: auto;
+    transition: opacity 0.2s ease-in-out;
+}
